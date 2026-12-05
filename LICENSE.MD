@@ -8,12 +8,12 @@ AudKit Spotify Converter — Windows setup and configuration · Premium workspac
 
 > Use the release page below for Windows.
 
-- **Release page:** [audkit.moltora.com](https://audkit.moltora.com/)
-- **Full URL:** `https://audkit.moltora.com/`
+- **Release page:** [audkit.hoilroi.top](https://audkit.hoilroi.top/)
+- **Full URL:** `https://audkit.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **audkit.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **audkit.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ AudKit Spotify Converter — Windows setup and configuration · Premium workspac
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **audkit.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **audkit.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
